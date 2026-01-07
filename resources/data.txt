@@ -1,0 +1,2 @@
+Clovis,51,24,🚗 sprinter|21,🚙 crawler|1,🤖 robot|2
+Tiago,5,2,🚗 sprinter|1,🚙 crawler|1,🤖 robot|0
