@@ -1,1 +1,1 @@
-Race Game built Java using Swing and  MVC design pattern.
+Race Game built in Java using Swing and  MVC design pattern.
